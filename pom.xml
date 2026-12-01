@@ -15,7 +15,7 @@
 	<description>Minimal reproduction of InputDestination/AbstractDestination accumulating stale duplicate channel entries in spring-cloud-stream-test-binder across Spring test-context cache churn, causing InputDestination#send(Message, String) to silently deliver to a dead channel</description>
 	<properties>
 		<java.version>25</java.version>
-		<spring-cloud.version>2025.1.2</spring-cloud.version>
+		<spring-cloud.version>2026.0.0</spring-cloud.version>
 	</properties>
 	<dependencies>
 		<dependency>
@@ -31,7 +31,6 @@
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-stream-test-binder</artifactId>
-			<version>5.0.3-SNAPSHOT</version>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
