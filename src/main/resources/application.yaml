@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: test-channel-binder-stale-bug
+  cloud:
+    function:
+      definition: receive
